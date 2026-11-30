@@ -20,7 +20,7 @@ require (
 	github.com/twmb/franz-go/plugin/kprom v1.5.0
 	github.com/xmidt-org/httpaux v0.4.6
 	github.com/xmidt-org/wrp-go/v5 v5.4.7
-	github.com/xmidt-org/wrpkafka v0.1.33
+	github.com/xmidt-org/wrpkafka v0.1.34
 	go.uber.org/fx v1.24.0
 	gopkg.in/dealancer/validate.v2 v2.1.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
@@ -76,7 +76,7 @@ require (
 	github.com/tinylib/msgp v1.6.5 // indirect
 	github.com/tklauser/go-sysconf v0.4.0 // indirect
 	github.com/tklauser/numcpus v0.12.0 // indirect
-	github.com/xmidt-org/eventor v1.0.51 // indirect
+	github.com/xmidt-org/eventor v1.0.52 // indirect
 	github.com/xmidt-org/wrphttp v0.4.0 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
