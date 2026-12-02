@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"xmidt-org/splitter/internal/log"
-	"xmidt-org/splitter/internal/metrics"
+	"github.com/xmidt-org/splitter/internal/log"
+	"github.com/xmidt-org/splitter/internal/metrics"
 
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/suite"

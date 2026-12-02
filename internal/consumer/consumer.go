@@ -13,9 +13,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"xmidt-org/splitter/internal/log"
-	"xmidt-org/splitter/internal/metrics"
-	"xmidt-org/splitter/internal/observe"
+	"github.com/xmidt-org/splitter/internal/log"
+	"github.com/xmidt-org/splitter/internal/metrics"
+	"github.com/xmidt-org/splitter/internal/observe"
 
 	"github.com/twmb/franz-go/pkg/kerr"
 	"github.com/twmb/franz-go/pkg/kgo"

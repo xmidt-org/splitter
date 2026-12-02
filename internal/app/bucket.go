@@ -6,7 +6,7 @@ package app
 import (
 	"fmt"
 
-	"xmidt-org/splitter/internal/bucket"
+	"github.com/xmidt-org/splitter/internal/bucket"
 
 	"go.uber.org/fx"
 )

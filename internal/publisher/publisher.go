@@ -10,9 +10,9 @@ import (
 	"log/slog"
 	"sync"
 
-	"xmidt-org/splitter/internal/log"
-	"xmidt-org/splitter/internal/metrics"
-	"xmidt-org/splitter/internal/observe"
+	"github.com/xmidt-org/splitter/internal/log"
+	"github.com/xmidt-org/splitter/internal/metrics"
+	"github.com/xmidt-org/splitter/internal/observe"
 
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/xmidt-org/wrp-go/v5"

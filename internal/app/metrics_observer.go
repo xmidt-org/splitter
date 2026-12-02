@@ -4,8 +4,8 @@
 package app
 
 import (
-	"xmidt-org/splitter/internal/metrics"
-	"xmidt-org/splitter/internal/observe"
+	"github.com/xmidt-org/splitter/internal/metrics"
+	"github.com/xmidt-org/splitter/internal/observe"
 
 	kit "github.com/go-kit/kit/metrics"
 

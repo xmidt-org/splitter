@@ -21,7 +21,7 @@ import (
 	"github.com/xmidt-org/wrp-go/v5"
 	"go.uber.org/fx"
 
-	"xmidt-org/splitter/internal/app"
+	"github.com/xmidt-org/splitter/internal/app"
 )
 
 // KafkaBroker represents a Kafka broker container with connection details and cleanup function.
