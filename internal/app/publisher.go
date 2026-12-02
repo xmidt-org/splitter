@@ -6,10 +6,10 @@ package app
 import (
 	"fmt"
 
-	"xmidt-org/splitter/internal/log"
-	"xmidt-org/splitter/internal/metrics"
-	"xmidt-org/splitter/internal/observe"
-	"xmidt-org/splitter/internal/publisher"
+	"github.com/xmidt-org/splitter/internal/log"
+	"github.com/xmidt-org/splitter/internal/metrics"
+	"github.com/xmidt-org/splitter/internal/observe"
+	"github.com/xmidt-org/splitter/internal/publisher"
 
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/xmidt-org/touchstone"

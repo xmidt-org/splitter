@@ -14,12 +14,12 @@ import (
 	"testing"
 	"time"
 
-	"xmidt-org/splitter/internal/bucket"
-	"xmidt-org/splitter/internal/consumer"
-	"xmidt-org/splitter/internal/log"
-	"xmidt-org/splitter/internal/metrics"
-	"xmidt-org/splitter/internal/observe"
-	"xmidt-org/splitter/internal/publisher"
+	"github.com/xmidt-org/splitter/internal/bucket"
+	"github.com/xmidt-org/splitter/internal/consumer"
+	"github.com/xmidt-org/splitter/internal/log"
+	"github.com/xmidt-org/splitter/internal/metrics"
+	"github.com/xmidt-org/splitter/internal/observe"
+	"github.com/xmidt-org/splitter/internal/publisher"
 
 	_ "github.com/goschtalt/goschtalt/pkg/typical"
 	_ "github.com/goschtalt/yaml-decoder"

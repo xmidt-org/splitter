@@ -4,9 +4,9 @@
 package app
 
 import (
+	"github.com/xmidt-org/splitter/internal/log"
+	"github.com/xmidt-org/splitter/internal/observe"
 	"log/slog"
-	"xmidt-org/splitter/internal/log"
-	"xmidt-org/splitter/internal/observe"
 
 	"go.uber.org/fx"
 )

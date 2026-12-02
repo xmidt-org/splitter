@@ -4,13 +4,13 @@
 package publisher
 
 import (
+	"github.com/xmidt-org/splitter/internal/log"
+	"github.com/xmidt-org/splitter/internal/metrics"
+	"github.com/xmidt-org/splitter/internal/observe"
 	"log/slog"
 	"os"
 	"testing"
 	"time"
-	"xmidt-org/splitter/internal/log"
-	"xmidt-org/splitter/internal/metrics"
-	"xmidt-org/splitter/internal/observe"
 
 	"github.com/stretchr/testify/suite"
 	"github.com/twmb/franz-go/pkg/kgo"

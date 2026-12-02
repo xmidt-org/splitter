@@ -6,7 +6,7 @@ package app
 import (
 	"testing"
 
-	"xmidt-org/splitter/internal/publisher"
+	"github.com/xmidt-org/splitter/internal/publisher"
 
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/stretchr/testify/assert"

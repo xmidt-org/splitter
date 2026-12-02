@@ -4,8 +4,8 @@
 package log
 
 import (
+	"github.com/xmidt-org/splitter/internal/observe"
 	"log/slog"
-	"xmidt-org/splitter/internal/observe"
 )
 
 // New creates a new Subject for logging events

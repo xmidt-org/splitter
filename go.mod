@@ -1,4 +1,5 @@
-module xmidt-org/splitter
+// Deprecated: use github.com/rdkcentral/splitter instead.
+module github.com/xmidt-org/splitter
 
 go 1.26.5
 
